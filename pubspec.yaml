@@ -2,7 +2,7 @@ name: azkar
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
-publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
 # The following defines the version and build number for your application.
 # A version number is three numbers separated by dots, like 1.2.43
@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.4+6
+version: 1.0.5+7
 
 environment:
   sdk: ^3.8.1
@@ -40,7 +40,6 @@ dependencies:
   intl: any
   shared_preferences: ^2.2.2
 
-
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -56,7 +55,10 @@ dev_dependencies:
 flutter_launcher_icons:
   android: true
   ios: true
-  image_path: "assets/icons/azkar-app-icon.png"
+  image_path: "assets/icons/azkar-app-icon-fullbleed.png"
+  remove_alpha_ios: true
+  adaptive_icon_foreground: "assets/icons/azkar-app-icon-fullbleed.png"
+  adaptive_icon_background: "#0F5954"
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
