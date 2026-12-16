@@ -94,4 +94,63 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get duaa_from_quran_description => 'Supplications from the Holy Quran';
+
+  @override
+  String get reminders => 'Reminders';
+
+  @override
+  String get dhikr_reminders => 'Dhikr Reminders';
+
+  @override
+  String get dhikr_reminders_subtitle =>
+      'Offline periodic notifications to remind you of dhikr';
+
+  @override
+  String get enable_reminders => 'Enable Reminders';
+
+  @override
+  String get reminder_interval => 'Reminder Frequency';
+
+  @override
+  String get every_hour => 'Every 1 hour';
+
+  @override
+  String get every_2_hours => 'Every 2 hours';
+
+  @override
+  String get every_3_hours => 'Every 3 hours';
+
+  @override
+  String get every_6_hours => 'Every 6 hours';
+
+  @override
+  String get once_daily => 'Once daily';
+
+  @override
+  String get quiet_hours => 'Quiet Hours';
+
+  @override
+  String get quiet_hours_subtitle => 'Pause reminders overnight';
+
+  @override
+  String get quiet_hours_from => 'From';
+
+  @override
+  String get quiet_hours_to => 'To';
+
+  @override
+  String get test_notification => 'Send Test Notification';
+
+  @override
+  String get test_notification_sent => 'Test notification sent';
+
+  @override
+  String get notification_permission_denied =>
+      'Notification permission was denied. Please enable it in device settings.';
+
+  @override
+  String get reminder_messages_title => 'Reminder Messages';
+
+  @override
+  String get reminder_notification_title => 'Dhikr Reminder';
 }
