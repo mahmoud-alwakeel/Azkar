@@ -96,4 +96,63 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get duaa_from_quran_description => 'أدعية مأثورة من القرآن الكريم';
+
+  @override
+  String get reminders => 'التذكيرات';
+
+  @override
+  String get dhikr_reminders => 'تذكيرات الأذكار';
+
+  @override
+  String get dhikr_reminders_subtitle =>
+      'إشعارات دورية بدون إنترنت لتذكيرك بذكر الله';
+
+  @override
+  String get enable_reminders => 'تفعيل التذكيرات';
+
+  @override
+  String get reminder_interval => 'تكرار التذكير';
+
+  @override
+  String get every_hour => 'كل ساعة';
+
+  @override
+  String get every_2_hours => 'كل ساعتين';
+
+  @override
+  String get every_3_hours => 'كل 3 ساعات';
+
+  @override
+  String get every_6_hours => 'كل 6 ساعات';
+
+  @override
+  String get once_daily => 'مرة يومياً';
+
+  @override
+  String get quiet_hours => 'ساعات الهدوء';
+
+  @override
+  String get quiet_hours_subtitle => 'إيقاف التذكيرات أثناء النوم';
+
+  @override
+  String get quiet_hours_from => 'من';
+
+  @override
+  String get quiet_hours_to => 'إلى';
+
+  @override
+  String get test_notification => 'إرسال إشعار تجريبي';
+
+  @override
+  String get test_notification_sent => 'تم إرسال إشعار تجريبي';
+
+  @override
+  String get notification_permission_denied =>
+      'تم رفض إذن الإشعارات. يرجى تفعيله من إعدادات الجهاز.';
+
+  @override
+  String get reminder_messages_title => 'أذكار التذكير';
+
+  @override
+  String get reminder_notification_title => 'تذكير بذكر الله';
 }

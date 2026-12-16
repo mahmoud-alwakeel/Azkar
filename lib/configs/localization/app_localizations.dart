@@ -265,6 +265,120 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Supplications from the Holy Quran'**
   String get duaa_from_quran_description;
+
+  /// No description provided for @reminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminders'**
+  String get reminders;
+
+  /// No description provided for @dhikr_reminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Dhikr Reminders'**
+  String get dhikr_reminders;
+
+  /// No description provided for @dhikr_reminders_subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline periodic notifications to remind you of dhikr'**
+  String get dhikr_reminders_subtitle;
+
+  /// No description provided for @enable_reminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Enable Reminders'**
+  String get enable_reminders;
+
+  /// No description provided for @reminder_interval.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminder Frequency'**
+  String get reminder_interval;
+
+  /// No description provided for @every_hour.
+  ///
+  /// In en, this message translates to:
+  /// **'Every 1 hour'**
+  String get every_hour;
+
+  /// No description provided for @every_2_hours.
+  ///
+  /// In en, this message translates to:
+  /// **'Every 2 hours'**
+  String get every_2_hours;
+
+  /// No description provided for @every_3_hours.
+  ///
+  /// In en, this message translates to:
+  /// **'Every 3 hours'**
+  String get every_3_hours;
+
+  /// No description provided for @every_6_hours.
+  ///
+  /// In en, this message translates to:
+  /// **'Every 6 hours'**
+  String get every_6_hours;
+
+  /// No description provided for @once_daily.
+  ///
+  /// In en, this message translates to:
+  /// **'Once daily'**
+  String get once_daily;
+
+  /// No description provided for @quiet_hours.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet Hours'**
+  String get quiet_hours;
+
+  /// No description provided for @quiet_hours_subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause reminders overnight'**
+  String get quiet_hours_subtitle;
+
+  /// No description provided for @quiet_hours_from.
+  ///
+  /// In en, this message translates to:
+  /// **'From'**
+  String get quiet_hours_from;
+
+  /// No description provided for @quiet_hours_to.
+  ///
+  /// In en, this message translates to:
+  /// **'To'**
+  String get quiet_hours_to;
+
+  /// No description provided for @test_notification.
+  ///
+  /// In en, this message translates to:
+  /// **'Send Test Notification'**
+  String get test_notification;
+
+  /// No description provided for @test_notification_sent.
+  ///
+  /// In en, this message translates to:
+  /// **'Test notification sent'**
+  String get test_notification_sent;
+
+  /// No description provided for @notification_permission_denied.
+  ///
+  /// In en, this message translates to:
+  /// **'Notification permission was denied. Please enable it in device settings.'**
+  String get notification_permission_denied;
+
+  /// No description provided for @reminder_messages_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminder Messages'**
+  String get reminder_messages_title;
+
+  /// No description provided for @reminder_notification_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Dhikr Reminder'**
+  String get reminder_notification_title;
 }
 
 class _AppLocalizationsDelegate
